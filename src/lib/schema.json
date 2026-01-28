@@ -1,0 +1,21 @@
+{
+  "summary": {
+    "overallQuality": "excellent | good | fair | poor",
+    "mainConcerns": ["string"]
+  },
+  "issues": [
+    {
+      "id": "ISSUE-001",
+      "category": "bug | performance | security | style | architecture",
+      "severity": "critical | warning | suggestion",
+      "description": "string",
+      "lineRange": {
+        "start": 0,
+        "end": 0
+      },
+      "recommendation": "string"
+    }
+  ],
+  "positiveNotes": ["string"],
+  "finalRecommendation": "approve | approve_with_changes | request_changes"
+}
